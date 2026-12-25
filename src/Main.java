@@ -117,4 +117,3 @@ public class Main {
         System.out.println("O fatorial de " + numFatorial + " é: " + fatorial);
         }
     }
-}
